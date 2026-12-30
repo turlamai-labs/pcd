@@ -7,4 +7,4 @@
 (define pkg-desc "Reader and writer for PCD point-cloud files (Point Cloud Library format v0.7): ascii, binary, and binary_compressed")
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
-(define test-omit-paths '("pcd/scribblings"))
+(define test-omit-paths '("pcd-doc"))
