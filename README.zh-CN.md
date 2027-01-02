@@ -47,7 +47,7 @@ raco pkg install pcd
 
 ## API 文档与本地验证
 
-[完整 Scribble API 手册](pcd/scribblings/pcd.scrbl)覆盖
+[完整 Scribble API 手册](pcd-doc/scribblings/pcd.scrbl)覆盖
 `point-cloud` 结构、端口/文件 API、PCD 0.7 三种存储模式、
 头部验证及错误行为。[可运行入门示例](pcd/examples/quickstart.rkt)
 使用合成点云，通过内存端口检查 `ascii`、`binary`、

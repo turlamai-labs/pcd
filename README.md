@@ -50,7 +50,7 @@ And reading any PCD file (with or without a preceding call to `pcd-write`):
 
 ## Tested API examples and development
 
-The complete [Scribble API reference](pcd/scribblings/pcd.scrbl) documents
+The complete [Scribble API reference](pcd-doc/scribblings/pcd.scrbl) documents
 the `point-cloud` structure, port and file APIs, the three PCD 0.7 storage
 modes, header validation and format errors. The [runnable quickstart](pcd/examples/quickstart.rkt)
 constructs a synthetic cloud and verifies **all three** `ascii`, `binary`

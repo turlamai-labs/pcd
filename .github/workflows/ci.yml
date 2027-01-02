@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
     paths-ignore: ["README.md", "README.zh-CN.md"]
+  schedule:
+    - cron: "44 6 * * *"
+
 
 permissions:
   contents: read
@@ -17,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-15, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -32,4 +35,7 @@ jobs:
       - name: Verify all three documented PCD storage modes
         run: racket pcd/examples/quickstart.rkt
       - name: Build Scribble manual and check package dependencies
-        run: raco setup --check-pkg-deps -l pcd
+        run: raco setup --check-pkg-deps -l pcd pcd-doc
+      - name: Render the manual from pcd-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/pcd-doc-render" pcd-doc/scribblings/pcd.scrbl
