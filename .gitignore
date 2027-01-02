@@ -10,3 +10,4 @@ doc/
 
 # macOS
 .DS_Store
+/pcd-doc/doc/
